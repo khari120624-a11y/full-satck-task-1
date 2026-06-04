@@ -92,7 +92,7 @@ The landing page is fully responsive and optimized for:
 1. Download or clone the repository.
 
 ```bash
-git clone <>
+git clone <https://github.com/khari120624-a11y/full-satck-task-1.git>
 ```
 
 2. Open the project folder.
